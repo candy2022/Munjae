@@ -1,46 +1,21 @@
-# Getting Started with Create React App
+# 영어 문장 단어 섞기 & 빈칸 문제 생성기
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+이 프로젝트는 React + TypeScript로 만든 **영어 학습용 웹사이트**입니다.  
+- 영어 문장을 입력하면 단어를 랜덤으로 섞어서 연습할 수 있습니다.  
+- 난이도 선택 가능: 완전 랜덤(어려움) / 일부만 섞기(쉬움)  
+- 빈칸 문제 생성 기능도 포함되어 있습니다.  
+- 큰따옴표 내용과 문장 부호를 유지하여 실제 문장 구조 학습에 최적화되어 있습니다.
 
-## Available Scripts
+## 배포 사이트
 
-In the project directory, you can run:
+[https://candy2022.github.io/Munjae/](https://candy2022.github.io/Munjae/)
 
-### `npm start`
+## 사용 방법
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+위 URL에서 바로 사용 가능합니다.
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+## 기술 스택
 
-### `npm test`
-
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
-
-### `npm run build`
-
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
-
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
-
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
-
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
+- React + TypeScript  
+- React Router (HashRouter)  
+- gh-pages를 이용한 GitHub Pages 배포
